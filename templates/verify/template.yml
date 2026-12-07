@@ -51,10 +51,10 @@ spec:
     oidc_issuer:
       default: $CI_SERVER_URL                 # GitLab SaaS = https://gitlab.com
     cosign_version:
-      default: v3.1.2
+      default: v3.1.6
     cosign_sha256:
       # cosign-linux-amd64 의 공식 sha256 (릴리스 cosign_checksums.txt) — 버전 올릴 때 같이 갱신
-      default: f7622ed3cf22e55e1ae6377c080979ff77a22da9981c11df222a2e444991e7cf
+      default: 318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6
 ---
 verify:
   stage: $[[ inputs.stage ]]
